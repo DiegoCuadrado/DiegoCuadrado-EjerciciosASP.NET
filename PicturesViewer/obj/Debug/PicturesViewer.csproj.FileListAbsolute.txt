@@ -1,0 +1,11 @@
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\bin\Debug\PicturesViewer.exe.config
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\bin\Debug\PicturesViewer.exe
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\bin\Debug\PicturesViewer.pdb
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.csproj.AssemblyReference.cache
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.Form1.resources
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.Properties.Resources.resources
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.csproj.GenerateResource.cache
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.csproj.CoreCompileInputs.cache
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.exe
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.pdb
+C:\Users\CAMPUSFP\source\repos\PicturesViewer\PicturesViewer\obj\Debug\PicturesViewer.exe.config
